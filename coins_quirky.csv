@@ -1,0 +1,4 @@
+id;ticker;coin_name;current_price;market_valuation
+polkadot;DOT;Polkadot;7.50;9000000000
+dogecoin;DOGE;Dogecoin;0.09;12000000000
+litecoin;LTC;Litecoin;72.00;5000000000

@@ -1,0 +1,6 @@
+coin_id,symbol,name,price_usd,market_cap_usd
+bitcoin,btc,Bitcoin,42000.50,800000000000
+ethereum,eth,Ethereum,2200.00,250000000000
+solana,sol,Solana,65.00,30000000000
+cardano,ada,Cardano,0.55,19000000000
+ripple,xrp,XRP,0.60,32000000000
